@@ -1,0 +1,46 @@
+{
+  "name": "arvyax-wellness-platform",
+  "version": "1.0.0",
+  "description": "A secure, full-stack wellness session platform for creating and sharing wellness content",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspace=frontend && npm install --workspace=backend",
+    "dev": "concurrently \"npm run dev --workspace=backend\" \"npm run dev --workspace=frontend\"",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "build:backend": "npm run build --workspace=backend",
+    "start": "npm run start --workspace=backend",
+    "test": "npm run test --workspace=frontend && npm run test --workspace=backend",
+    "clean": "rm -rf frontend/dist frontend/node_modules backend/dist backend/node_modules node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "wellness",
+    "sessions",
+    "yoga",
+    "meditation",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "typescript"
+  ],
+  "author": "Arvyax Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/arvyax-wellness-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/arvyax-wellness-platform/issues"
+  },
+  "homepage": "https://github.com/your-username/arvyax-wellness-platform#readme"
+}
