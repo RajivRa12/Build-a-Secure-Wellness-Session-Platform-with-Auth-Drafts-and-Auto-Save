@@ -14,13 +14,18 @@
     "dev:backend": "npm run dev --workspace=backend",
     "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
     "build:frontend": "npm run build --workspace=frontend",
+    "build:client": "npm run build --workspace=frontend",
     "build:backend": "npm run build --workspace=backend",
     "start": "npm run start --workspace=backend",
     "test": "npm run test --workspace=frontend && npm run test --workspace=backend",
-    "clean": "rm -rf frontend/dist frontend/node_modules backend/dist backend/node_modules node_modules"
+    "clean": "rm -rf frontend/dist frontend/node_modules backend/dist backend/node_modules node_modules",
+    "netlify:dev": "netlify dev",
+    "netlify:build": "npm run build:frontend",
+    "netlify:serve": "netlify dev --dir=frontend/dist --port=8888"
   },
   "devDependencies": {
-    "concurrently": "^8.2.2"
+    "concurrently": "^8.2.2",
+    "netlify-cli": "^23.0.0"
   },
   "keywords": [
     "wellness",
